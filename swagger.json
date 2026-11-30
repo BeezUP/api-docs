@@ -21387,11 +21387,14 @@
                   "startUtcDate": "2016-02-13T12:01:11Z",
                   "endUtcDate": "2016-02-13T12:02:00Z",
                   "processingStatus": "Done",
-                  "exportedProducts": "10142",
-                  "transmittedItems": "10042",
-                  "publishedItems": "10041",
-                  "publishedItemsWithWarning": "123",
-                  "failedItems": "1",
+                  "exported": "10142",
+                  "sentPublished": "10000",
+                  "sentUnpublished": "42",
+                  "published": "9999",
+                  "publishedFailed": "1",
+                  "unpublished": "42",
+                  "unpublishedFailed": "0",
+                  "alreadyExisting": "100",
                   "errorMessage": "",
                   "htmlReportUrl": "http://www.myreporthtml.com",
                   "htmlReportGenerationErrorMessage": ""
@@ -21401,11 +21404,14 @@
                   "startUtcDate": "2016-02-13T12:01:11Z",
                   "endUtcDate": "2016-02-13T12:02:00Z",
                   "processingStatus": "Done",
-                  "exportedProducts": "10142",
-                  "transmittedItems": "10042",
-                  "publishedItems": "10041",
-                  "publishedItemsWithWarning": "123",
-                  "failedItems": "1",
+                  "exported": "10142",
+                  "sentPublished": "10000",
+                  "sentUnpublished": "42",
+                  "published": "9999",
+                  "publishedFailed": "1",
+                  "unpublished": "42",
+                  "unpublishedFailed": "0",
+                  "alreadyExisting": "100",
                   "errorMessage": "",
                   "htmlReportUrl": "http://www.myreporthtml.com",
                   "htmlReportGenerationErrorMessage": ""
@@ -21414,11 +21420,14 @@
                   "feedType": "Pricing",
                   "startUtcDate": "2016-02-13T12:01:11Z",
                   "processingStatus": "InProgress",
-                  "exportedProducts": "10142",
-                  "transmittedItems": "10042",
-                  "publishedItems": "10041",
-                  "publishedItemsWithWarning": "123",
-                  "failedItems": "1",
+                  "exported": "10142",
+                  "sentPublished": "10000",
+                  "sentUnpublished": "42",
+                  "published": "9999",
+                  "publishedFailed": "1",
+                  "unpublished": "42",
+                  "unpublishedFailed": "0",
+                  "alreadyExisting": "100",
                   "errorMessage": "",
                   "htmlReportUrl": "http://www.myreporthtml.com",
                   "htmlReportGenerationErrorMessage": ""
@@ -21429,15 +21438,18 @@
               "publicationType": "PublishProducts",
               "feeds": [
                 {
-                  "feedType": "Product",
+                  "feedType": "Products",
                   "startUtcDate": "2016-02-13T12:01:11Z",
                   "endUtcDate": "2016-02-13T12:02:00Z",
                   "processingStatus": "Done",
-                  "exportedProducts": "10142",
-                  "transmittedItems": "10042",
-                  "publishedItems": "10041",
-                  "publishedItemsWithWarning": "123",
-                  "failedItems": "1",
+                  "exported": "10142",
+                  "sentPublished": "10000",
+                  "sentUnpublished": "42",
+                  "published": "9999",
+                  "publishedFailed": "1",
+                  "unpublished": "42",
+                  "unpublishedFailed": "0",
+                  "alreadyExisting": "100",
                   "errorMessage": "",
                   "htmlReportUrl": "http://www.myreporthtml.com",
                   "htmlReportGenerationErrorMessage": ""
@@ -21447,11 +21459,14 @@
                   "startUtcDate": "2016-02-13T12:01:11Z",
                   "endUtcDate": "2016-02-13T12:02:00Z",
                   "processingStatus": "Done",
-                  "exportedProducts": "10142",
-                  "transmittedItems": "10042",
-                  "publishedItems": "10041",
-                  "publishedItemsWithWarning": "123",
-                  "failedItems": "1",
+                  "exported": "10142",
+                  "sentPublished": "10000",
+                  "sentUnpublished": "42",
+                  "published": "9999",
+                  "publishedFailed": "1",
+                  "unpublished": "42",
+                  "unpublishedFailed": "0",
+                  "alreadyExisting": "100",
                   "errorMessage": "",
                   "htmlReportUrl": "http://www.myreporthtml.com",
                   "htmlReportGenerationErrorMessage": ""
@@ -21460,11 +21475,14 @@
                   "feedType": "Pricing",
                   "startUtcDate": "2016-02-13T12:01:11Z",
                   "processingStatus": "InProgress",
-                  "exportedProducts": "10142",
-                  "transmittedItems": "10042",
-                  "publishedItems": "10041",
-                  "publishedItemsWithWarning": "123",
-                  "failedItems": "1",
+                  "exported": "10142",
+                  "sentPublished": "10000",
+                  "sentUnpublished": "42",
+                  "published": "9999",
+                  "publishedFailed": "1",
+                  "unpublished": "42",
+                  "unpublishedFailed": "0",
+                  "alreadyExisting": "100",
                   "errorMessage": "",
                   "htmlReportUrl": "http://www.myreporthtml.com",
                   "htmlReportGenerationErrorMessage": ""
@@ -21498,11 +21516,14 @@
               "startUtcDate": "2016-02-13T12:01:11Z",
               "endUtcDate": "2016-02-13T12:02:00Z",
               "processingStatus": "Done",
-              "exportedProducts": "10142",
-              "transmittedItems": "10042",
-              "publishedItems": "10041",
-              "publishedItemsWithWarning": "123",
-              "failedItems": "1",
+              "exported": "10142",
+              "sentPublished": "10000",
+              "sentUnpublished": "42",
+              "published": "9999",
+              "publishedFailed": "1",
+              "unpublished": "42",
+              "unpublishedFailed": "0",
+              "alreadyExisting": "100",
               "errorMessage": "",
               "htmlReportUrl": "http://www.myreporthtml.com",
               "htmlReportGenerationErrorMessage": ""
@@ -21535,40 +21556,72 @@
           "type": "string",
           "example": "2016-02-13T12:02:00Z"
         },
+        "firstSubmissionUtcDate": {
+          "format": "date-time",
+          "description": "The time the feed was first submitted to the marketplace (UTC timezone)",
+          "type": "string",
+          "example": "2016-02-13T12:01:30Z"
+        },
         "processingStatus": {
           "description": "The processing status",
           "type": "string",
           "example": "Done"
         },
-        "exportedProducts": {
+        "exported": {
           "format": "int32",
-          "description": "The product count downloaded from BeezUP Export",
+          "description": "The item count (products or offers) exported from BeezUP Export",
           "type": "integer",
+          "minimum": 0,
           "example": "10142"
         },
-        "transmittedItems": {
+        "sentPublished": {
           "format": "int32",
-          "description": "The item count (products or offers) sent to the marketplace",
+          "description": "The item count (products or offers) sent to the marketplace for publication",
           "type": "integer",
-          "example": "10042"
+          "minimum": 0,
+          "example": "10000"
         },
-        "publishedItems": {
+        "sentUnpublished": {
           "format": "int32",
-          "description": "The item count (products or offers) the marketplace flagged as successful",
+          "description": "The item count (products or offers) sent to the marketplace for unpublication",
           "type": "integer",
-          "example": "10041"
+          "minimum": 0,
+          "example": "42"
         },
-        "publishedItemsWithWarning": {
+        "published": {
           "format": "int32",
-          "description": "The item count (products or offers) the marketplace flagged as successful with warnings",
+          "description": "The item count (products or offers) the marketplace flagged as successfully published",
           "type": "integer",
-          "example": "123"
+          "minimum": 0,
+          "example": "9999"
         },
-        "failedItems": {
+        "publishedFailed": {
           "format": "int32",
-          "description": "The item count (products or offers) the marketplace flagged as failed",
+          "description": "The item count (products or offers) the marketplace flagged as failed to publish",
           "type": "integer",
+          "minimum": 0,
           "example": "1"
+        },
+        "unpublished": {
+          "format": "int32",
+          "description": "The item count (products or offers) the marketplace flagged as successfully unpublished",
+          "type": "integer",
+          "minimum": 0,
+          "example": "42"
+        },
+        "unpublishedFailed": {
+          "format": "int32",
+          "description": "The item count (products or offers) the marketplace flagged as failed to unpublish",
+          "type": "integer",
+          "minimum": 0,
+          "example": "0"
+        },
+        "alreadyExisting": {
+          "format": "int32",
+          "description": "The item count (products or offers) already existing on the marketplace",
+          "type": "integer",
+          "minimum": 0,
+          "example": "100"
         },
         "errorMessage": {
           "description": "The error message",
@@ -21584,7 +21637,7 @@
         "htmlReportGenerationErrorMessage": {
           "description": "The error message if the Html Report generation failed",
           "type": "string",
-          "example": "Example error message"
+          "example": ""
         },
         "completed": {
           "description": "Indicates if the publication is completed or not",
