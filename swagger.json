@@ -25269,6 +25269,10 @@
           "description": "The order item marketplace product identifier",
           "type": "string"
         },
+        "orderItem_DiscountType": {
+          "description": "The order item discount type",
+          "type": "string"
+        },
         "orderHarvestErrors": {
           "$ref": "#/definitions/orderHarvestErrors"
         }
