@@ -21562,6 +21562,30 @@
           "type": "string",
           "example": "2016-02-13T12:01:30Z"
         },
+        "beezupStartUtcDate": {
+          "format": "date-time",
+          "description": "The start time of the BeezUP side of the feed publication (UTC timezone)",
+          "type": "string",
+          "example": "2016-02-13T12:01:11Z"
+        },
+        "beezupEndUtcDate": {
+          "format": "date-time",
+          "description": "The end time of the BeezUP side of the feed publication (UTC timezone)",
+          "type": "string",
+          "example": "2016-02-13T12:01:25Z"
+        },
+        "marketplaceStartUtcDate": {
+          "format": "date-time",
+          "description": "The start time of the marketplace side of the feed publication (UTC timezone)",
+          "type": "string",
+          "example": "2016-02-13T12:01:30Z"
+        },
+        "marketplaceEndUtcDate": {
+          "format": "date-time",
+          "description": "The end time of the marketplace side of the feed publication (UTC timezone)",
+          "type": "string",
+          "example": "2016-02-13T12:02:00Z"
+        },
         "processingStatus": {
           "description": "The processing status",
           "type": "string",
