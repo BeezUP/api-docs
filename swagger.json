@@ -24927,6 +24927,10 @@
               "description": "The country of the shipping method of this order",
               "type": "string"
             },
+            "order_Reference": {
+              "description": "The reference of the order",
+              "type": "string"
+            },
             "orderItems": {
               "type": "array",
               "items": {
